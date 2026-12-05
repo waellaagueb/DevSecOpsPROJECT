@@ -1,0 +1,11 @@
+.git
+.github
+tests
+monitoring
+__pycache__
+*.pyc
+.venv
+coverage.xml
+.coverage
+results.sarif
+trivy-report.json
